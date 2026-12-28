@@ -2,392 +2,189 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Alisson Preto Souza | Página Acadêmica</title>
-<meta name="description" content="Alisson Preto Souza, professor e pesquisador da Universidade Federal de Pelotas. Literatura Inglesa, tradução, intermidialidade e estudos comparados.">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alisson Preto Souza</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #252525;
+      line-height: 1.65;
+    }
 
-<style>
-* { box-sizing: border-box; margin: 0; padding: 0; }
+    header {
+      background: #f5f6f8;
+      border-bottom: 1px solid #dedede;
+      padding: 35px max(24px, calc((100% - 980px)/2));
+    }
 
-html { scroll-behavior: smooth; }
+    h1 {
+      margin: 0;
+      font-size: 2.7rem;
+      letter-spacing: -1px;
+    }
 
-body {
-  font-family: Georgia, 'Times New Roman', serif;
-  color: #29384b;
-  background: #fff;
-  line-height: 1.8;
-}
+    .subtitle {
+      color: #666;
+      font-size: 1.15rem;
+      margin-top: 5px;
+    }
 
-header {
-  padding: 25px 8%;
-  border-bottom: 1px solid #e8ebef;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 18px;
-}
+    nav {
+      display: flex;
+      gap: 30px;
+      margin-top: 22px;
+    }
 
-.logo {
-  font-size: 17px;
-  color: #142b49;
-  letter-spacing: 1.5px;
-}
+    nav a, a {
+      color: #28558d;
+      text-decoration: none;
+    }
 
-nav {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 20px;
-}
+    nav a { color: #252525; }
 
-nav a {
-  text-decoration: none;
-  color: #526174;
-  font: 12px Arial, sans-serif;
-}
+    main {
+      max-width: 980px;
+      margin: 45px auto;
+      padding: 0 24px;
+    }
 
-nav a:hover { color: #a17c48; }
+    section { margin-bottom: 55px; }
 
-.hero {
-  padding: 115px 12% 105px;
-  background: #f4f6f9;
-}
+    h2 {
+      font-size: 1.8rem;
+      margin-bottom: 20px;
+    }
 
-.eyebrow {
-  color: #a17c48;
-  text-transform: uppercase;
-  letter-spacing: 3px;
-  font: 12px Arial, sans-serif;
-  margin-bottom: 25px;
-}
+    .intro {
+      display: grid;
+      grid-template-columns: 250px 1fr;
+      gap: 38px;
+      align-items: start;
+    }
 
-h1 {
-  font-size: clamp(42px, 6vw, 68px);
-  color: #142b49;
-  font-weight: normal;
-  line-height: 1.15;
-}
+    .portrait {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      border-radius: 5px;
+    }
 
-.hero p {
-  margin-top: 28px;
-  max-width: 730px;
-  font-size: 19px;
-  color: #59697b;
-}
+    .bio { font-size: 1.15rem; }
 
-section {
-  padding: 78px 12%;
-  border-bottom: 1px solid #edf0f3;
-  scroll-margin-top: 30px;
-}
+    .education {
+      list-style: none;
+      padding: 0;
+    }
 
-h2 {
-  color: #142b49;
-  font-size: 32px;
-  font-weight: normal;
-  margin-bottom: 25px;
-}
+    .education li {
+      padding: 15px 0;
+      border-top: 1px solid #dedede;
+    }
 
-h3 {
-  color: #243b59;
-  font-size: 20px;
-  font-weight: normal;
-  margin-bottom: 10px;
-}
+    .education strong { display: block; }
 
-section p {
-  max-width: 850px;
-  margin-bottom: 18px;
-}
+    .education span { color: #666; }
 
-.eyebrow-small {
-  color: #a17c48;
-  font: 11px Arial, sans-serif;
-  text-transform: uppercase;
-  letter-spacing: 2px;
-  margin-bottom: 12px;
-}
+    footer {
+      border-top: 1px solid #dedede;
+      padding: 25px;
+      text-align: center;
+      color: #666;
+    }
 
-.grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 25px;
-  margin-top: 35px;
-}
-
-.item {
-  padding: 27px;
-  background: #f6f7f9;
-  border-top: 2px solid #b49a70;
-}
-
-.item p {
-  font-size: 15px;
-  color: #667386;
-  margin-top: 10px;
-  margin-bottom: 0;
-}
-
-.group {
-  margin-top: 30px;
-  padding: 35px;
-  background: #f2f5fa;
-  border-left: 4px solid #244b79;
-}
-
-.group h3 {
-  font-size: 26px;
-  color: #142b49;
-}
-
-.link {
-  color: #244b79;
-  text-decoration: none;
-  border-bottom: 1px solid #a8b8ca;
-}
-
-.link:hover { color: #a17c48; }
-
-footer {
-  padding: 45px 12%;
-  background: #142b49;
-  color: #dce3ec;
-  font-size: 14px;
-}
-
-footer a { color: #d9bd91; }
-
-@media(max-width:650px) {
-  header { padding: 22px 6%; }
-  .hero { padding: 75px 7%; }
-  section { padding: 60px 7%; }
-  footer { padding: 35px 7%; }
-  .group { padding: 25px; }
-}
-</style>
+    @media(max-width: 650px) {
+      .intro { grid-template-columns: 1fr; }
+      .portrait { max-width: 290px; }
+      h1 { font-size: 2rem; }
+    }
+  </style>
 </head>
 
 <body>
 
 <header>
-  <div class="logo">ALISSON PRETO SOUZA</div>
+  <h1>Alisson Preto Souza</h1>
+  <p class="subtitle">
+    Professor de Literatura Inglesa · Universidade Federal de Pelotas (UFPel)
+  </p>
+
   <nav>
-    <a href="#sobre">Sobre</a>
-    <a href="#atuacao">Atuação</a>
-    <a href="#pesquisa">Pesquisa</a>
-    <a href="#glenci">GLENCI</a>
+    <a href="#inicio">Início</a>
+    <a href="#educacao">Educação</a>
     <a href="#contato">Contato</a>
   </nav>
 </header>
 
 <main>
 
-<div class="hero">
-  <div class="eyebrow">Literatura · Tradução · Pesquisa</div>
-  <h1>Alisson Preto Souza</h1>
-  <p>
-    Doutor em Letras, professor e pesquisador da
-    Universidade Federal de Pelotas (UFPel).
-    Atua no ensino de Literatura Inglesa, na gestão
-    acadêmica e na pesquisa sobre literatura, narrativas
-    e relações entre diferentes mídias.
-  </p>
-</div>
+  <section id="inicio" class="intro">
+    <img
+      class="portrait"
+      src="assets/alisson-preto-souza.jpg"
+      alt="Alisson Preto Souza"
+    >
 
-<section id="sobre">
-  <div class="eyebrow-small">Trajetória acadêmica</div>
-  <h2>Sobre</h2>
-  <p>
-    Alisson Preto Souza é doutor em Letras e professor
-    da Universidade Federal de Pelotas (UFPel).
-    Sua trajetória acadêmica articula o ensino de
-    Literatura Inglesa, os estudos literários e a
-    investigação das relações entre literatura,
-    cultura e diferentes formas de expressão.
-  </p>
-  <p>
-    Desenvolve atividades de ensino, pesquisa,
-    orientação acadêmica e gestão universitária,
-    com especial atenção às perspectivas comparatistas,
-    à narratologia e aos estudos de intermidialidade.
-  </p>
-</section>
-
-<section id="atuacao">
-  <div class="eyebrow-small">Universidade Federal de Pelotas</div>
-  <h2>Atuação acadêmica</h2>
-
-  <div class="grid">
-    <div class="item">
-      <h3>Docência em Literatura Inglesa</h3>
-      <p>
-        Professor com atuação docente regular na área
-        de Literatura Inglesa, ministrando disciplinas
-        semestralmente na Universidade Federal de Pelotas.
+    <div>
+      <h2>Sobre</h2>
+      <p class="bio">
+        Sou doutor em Letras e professor da Universidade Federal de Pelotas
+        (UFPel), onde atuo na área de Literaturas de Língua Inglesa.
+        Minha pesquisa se desenvolve nos campos da literatura comparada,
+        intermidialidade, narratologia e estudos de jogos.
       </p>
     </div>
+  </section>
 
-    <div class="item">
-      <h3>Coordenação do Curso de Tradução em Inglês</h3>
-      <p>
-        Coordenador do Curso de Tradução em Inglês
-        da Universidade Federal de Pelotas (UFPel).
-      </p>
-    </div>
+  <section id="educacao">
+    <h2>Educação</h2>
 
-    <div class="item">
-      <h3>Coordenação de grupo de pesquisa</h3>
-      <p>
-        Coordenador do GLENCI, grupo de pesquisa
-        dedicado à investigação das relações entre
-        literatura, narrativas e diferentes mídias.
-      </p>
-    </div>
-  </div>
-</section>
+    <ul class="education">
+      <li>
+        <strong>Doutorado em Letras</strong>
+        <span>Universidade Federal do Rio Grande do Sul (UFRGS), 2024</span>
+      </li>
 
-<section id="pesquisa">
-  <div class="eyebrow-small">Interesses e investigações</div>
-  <h2>Pesquisa</h2>
+      <li>
+        <strong>Doutorado Sanduíche em Literatura Comparada</strong>
+        <span>University of Toronto (UofT)</span>
+      </li>
 
-  <p>
-    Seus interesses de pesquisa abrangem diferentes
-    perspectivas dos estudos literários e culturais,
-    com ênfase nas relações entre narrativas, mídias,
-    formas estéticas e processos de representação.
-  </p>
+      <li>
+        <strong>Mestrado em Letras</strong>
+        <span>Universidade Federal do Rio Grande do Sul (UFRGS), 2019</span>
+      </li>
 
-  <div class="grid">
-    <div class="item">
-      <h3>Literaturas de Língua Inglesa</h3>
-      <p>
-        Tradições literárias, períodos históricos,
-        autores, obras e perspectivas críticas.
-      </p>
-    </div>
+      <li>
+        <strong>Licenciatura em Letras — Português e Inglês</strong>
+        <span>Universidade Federal do Rio Grande (FURG)</span>
+      </li>
+    </ul>
+  </section>
 
-    <div class="item">
-      <h3>Intermidialidade</h3>
-      <p>
-        Relações entre literatura, cinema, jogos
-        digitais e outras formas de expressão.
-      </p>
-    </div>
-
-    <div class="item">
-      <h3>Narratologia</h3>
-      <p>
-        Teorias da narrativa, estruturas narrativas
-        e processos de construção de sentido.
-      </p>
-    </div>
-
-    <div class="item">
-      <h3>Literatura Comparada</h3>
-      <p>
-        Diálogos entre textos, tradições literárias,
-        culturas e diferentes contextos.
-      </p>
-    </div>
-
-    <div class="item">
-      <h3>Game Studies</h3>
-      <p>
-        Jogos digitais como objetos culturais,
-        narrativos, estéticos e intermidiáticos.
-      </p>
-    </div>
-
-    <div class="item">
-      <h3>Metamorfose e Alteridade</h3>
-      <p>
-        Transformação, identidade, corporalidade
-        e representação na literatura.
-      </p>
-    </div>
-  </div>
-</section>
-
-<section id="glenci">
-  <div class="eyebrow-small">Pesquisa e orientação</div>
-  <h2>GLENCI</h2>
-
-  <div class="group">
-    <h3>GLENCI — Grupo de Pesquisa</h3>
+  <section id="contato">
+    <h2>Contato</h2>
 
     <p>
-      Grupo de pesquisa coordenado por Alisson Preto
-      Souza na Universidade Federal de Pelotas.
-      Desenvolve investigações sobre literatura,
-      narrativas e suas relações com diferentes
-      formas de expressão e mediação.
-    </p>
-
-    <p>
-      Suas atividades envolvem discussões sobre
-      intermidialidade, narratologia, literatura
-      comparada e game studies, promovendo o diálogo
-      entre diferentes objetos culturais e perspectivas
-      de investigação.
-    </p>
-
-    <p>
-      <a class="link"
-         href="https://www.instagram.com/glenci.ufpel/"
-         target="_blank" rel="noopener">
-         Conheça o GLENCI no Instagram →
+      <strong>E-mail institucional:</strong>
+      <a href="mailto:alisson.preto@ufpel.edu.br">
+        alisson.preto@ufpel.edu.br
       </a>
     </p>
-  </div>
-</section>
 
-<section id="ensino">
-  <div class="eyebrow-small">Formação universitária</div>
-  <h2>Ensino</h2>
-
-  <p>
-    Sua atuação docente concentra-se no ensino
-    de Literatura Inglesa, com experiência regular
-    na oferta de disciplinas da área na UFPel.
-  </p>
-
-  <p>
-    Também desenvolve atividades acadêmicas
-    relacionadas à formação em tradução, aos
-    estudos literários e às relações entre literatura
-    e outras manifestações culturais.
-  </p>
-</section>
-
-<section id="contato">
-  <div class="eyebrow-small">Conexões acadêmicas</div>
-  <h2>Contato e referências</h2>
-
-  <p>
-    Para informações sobre atividades acadêmicas,
-    pesquisas, projetos e possibilidades de colaboração:
-  </p>
-
-  <p>
-    <a class="link" href="https://lattes.cnpq.br/"
-       target="_blank" rel="noopener">Currículo Lattes</a>
-    &nbsp; · &nbsp;
-    <a class="link" href="https://orcid.org/"
-       target="_blank" rel="noopener">ORCID</a>
-    &nbsp; · &nbsp;
-    <a class="link"
-       href="https://www.instagram.com/glenci.ufpel/"
-       target="_blank" rel="noopener">GLENCI Instagram</a>
-  </p>
-</section>
+    <p>
+      <strong>Social media:</strong>
+      <a href="https://www.instagram.com/glenci.ufpel/">
+        GLENCI
+      </a>
+    </p>
+  </section>
 
 </main>
 
 <footer>
-  <p>Alisson Preto Souza</p>
-  <p>Universidade Federal de Pelotas · UFPel</p>
-  <p>Literatura, tradução e pesquisa.</p>
+  Alisson Preto Souza · UFPel
 </footer>
 
 </body>
